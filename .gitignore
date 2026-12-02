@@ -1,0 +1,8 @@
+runs/
+runs_*/
+sweeps/
+logs/
+__pycache__/
+*.pyc
+*.ckpt
+.venv/
